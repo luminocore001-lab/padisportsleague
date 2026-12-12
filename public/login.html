@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player Login — Padi Cricket League</title>
+  <meta name="description" content="Log in to your Padi Cricket League player dashboard to view your player code, team and profile.">
+  <meta name="theme-color" content="#230a43">
+  <link rel="icon" href="assets/seed/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css?v=7">
+</head>
+<body data-page="login">
+  <script src="assets/loader.js?v=7"></script>
+  <script src="assets/sfx.js?v=7"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="auth-shell">
+      <aside class="auth-poster">
+        <div>
+          <div class="eyebrow" style="color:#ffd400">Player portal</div>
+          <h2 class="auth-poster__title display">Welcome back to <em>Padi.</em></h2>
+          <p>Your player code, your team and your season — all in one place. Log in with the Gmail you registered with.</p>
+          <ul class="auth-poster__list">
+            <li>Find your unique player code</li>
+            <li>See which team picked you</li>
+            <li>Check the next fixture and league updates</li>
+          </ul>
+        </div>
+        <div class="auth-poster__footer">Padi Cricket League · Founded by Manikandan</div>
+      </aside>
+
+      <section class="auth-panel">
+        <div class="auth-card">
+          <div class="auth-card__kicker">Player portal</div>
+          <h1 class="display">Log in</h1>
+          <p>New to the league? <a href="register.html" style="color:var(--purple);font-weight:700">Create your player profile</a>.</p>
+
+          <form id="loginForm" class="form-grid" novalidate>
+            <div class="form-alert" id="formAlert" role="alert"></div>
+            <div class="field">
+              <label for="email">Gmail address</label>
+              <input id="email" name="email" type="email" placeholder="yourname@gmail.com" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" placeholder="Your password" autocomplete="current-password" required>
+            </div>
+            <button class="btn btn--yellow btn--block" type="submit" id="loginSubmit">Sign in</button>
+            <div class="auth-foot">Forgot your password? Contact the league office at <a href="mailto:hello@padicricketleague.com">hello@padicricketleague.com</a>.</div>
+          </form>
+
+          <div class="auth-guest">
+            League admin? <a href="admin.html" style="color:var(--purple);font-weight:700">Open the admin panel →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js?v=7"></script>
+</body>
+</html>

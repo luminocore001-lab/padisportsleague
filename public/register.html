@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player Registration — Padi Cricket League</title>
+  <meta name="description" content="Register as a Padi Cricket League player. Create your profile with Gmail, upload a photo, choose your role and receive your player code.">
+  <meta name="theme-color" content="#230a43">
+  <link rel="icon" href="assets/seed/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css?v=7">
+</head>
+<body data-page="register">
+  <script src="assets/loader.js?v=7"></script>
+  <script src="assets/sfx.js?v=7"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="auth-shell">
+      <aside class="auth-poster">
+        <div>
+          <div class="eyebrow" style="color:#ffd400">Player registration · PCL 2026</div>
+          <h2 class="auth-poster__title display">Your league is <em>calling.</em></h2>
+          <p>Eight teams, one ground, and a selection day that changes everything. Put your name in the hat.</p>
+          <ul class="auth-poster__list">
+            <li>Create your profile with a Gmail account</li>
+            <li>Upload a clear photo and choose your playing role</li>
+            <li>Get a unique player code the moment you register</li>
+            <li>Only the league admin can add you to a team — using your code</li>
+          </ul>
+        </div>
+        <div class="auth-poster__footer">Padi Cricket League · Founded by Manikandan</div>
+      </aside>
+
+      <section class="auth-panel">
+        <div class="auth-card" id="registerCard">
+          <div class="auth-card__kicker">Join the league</div>
+          <h1 class="display">Create your player profile</h1>
+          <p>Already registered? <a href="login.html" style="color:var(--purple);font-weight:700">Log in to your dashboard</a>.</p>
+
+          <form id="registerForm" class="form-grid" novalidate>
+            <div class="form-alert" id="formAlert" role="alert"></div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="name" type="text" placeholder="Your name on the scoresheet" autocomplete="name" required minlength="3" maxlength="60">
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" placeholder="+91 90000 00000" autocomplete="tel" maxlength="20">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="email">Gmail address</label>
+              <input id="email" name="email" type="email" placeholder="yourname@gmail.com" autocomplete="email" required pattern="^[^\s@]+@gmail\.com$">
+              <div class="field__hint">Player accounts must use a Gmail address — you'll log in with this.</div>
+            </div>
+
+            <div class="field">
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" placeholder="At least 8 characters" autocomplete="new-password" required minlength="8">
+            </div>
+
+            <div class="field">
+              <label>Profile photo</label>
+              <div class="photo-picker">
+                <div class="photo-picker__preview" id="photoPreview" role="button" tabindex="0" aria-label="Add photo — upload profile photo">Add<br>photo</div>
+                <div class="photo-picker__copy">
+                  <b>Upload a clear face photo</b>
+                  JPG, PNG or WEBP. Selectors use this to identify you on match day.
+                  <div><button type="button" class="btn btn--outline btn--sm" id="pickPhoto" style="margin-top:8px">Choose photo</button></div>
+                </div>
+                <input type="file" id="photoInput" accept="image/png,image/jpeg,image/webp" aria-label="Choose profile photo">
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Playing role</label>
+              <div class="role-grid">
+                <label class="role-option"><input type="radio" name="role" value="Batter" checked><span>Batter</span></label>
+                <label class="role-option"><input type="radio" name="role" value="Bowler"><span>Bowler</span></label>
+                <label class="role-option"><input type="radio" name="role" value="All-Rounder"><span>All-Rounder</span></label>
+                <label class="role-option"><input type="radio" name="role" value="Wicket-Keeper"><span>Wicket-Keeper</span></label>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="battingStyle">Batting style</label>
+                <select id="battingStyle" name="battingStyle">
+                  <option>Right-hand bat</option>
+                  <option>Left-hand bat</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bowlingStyle">Bowling style</label>
+                <select id="bowlingStyle" name="bowlingStyle">
+                  <option>Right-arm fast</option>
+                  <option>Right-arm medium</option>
+                  <option>Right-arm off-spin</option>
+                  <option>Right-arm leg-spin</option>
+                  <option>Left-arm medium</option>
+                  <option>Left-arm spin</option>
+                  <option>Does not bowl</option>
+                </select>
+              </div>
+            </div>
+
+            <button class="btn btn--yellow btn--block" type="submit" id="registerSubmit">Create my player account</button>
+            <div class="auth-foot">By registering you agree to play by the league's code of conduct. Already have a code? <a href="login.html">Log in</a></div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js?v=7"></script>
+</body>
+</html>

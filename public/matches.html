@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matches &amp; Results — Padi Cricket League</title>
+  <meta name="description" content="Padi Cricket League fixtures, results, player of the match and full match history.">
+  <meta name="theme-color" content="#230a43">
+  <link rel="icon" href="assets/seed/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css?v=7">
+</head>
+<body data-page="matches">
+  <script src="assets/loader.js?v=7"></script>
+  <script src="assets/sfx.js?v=7"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap page-hero__inner">
+        <div class="breadcrumb"><a href="index.html">Home</a> / <span>Matches</span></div>
+        <h1 class="display">Matches &amp; results</h1>
+        <p>Every fixture, every scoreline. The next game, the season so far and the moments that decided it.</p>
+      </div>
+    </section>
+
+    <section class="section section--cream">
+      <div class="wrap">
+        <div id="featureNext">
+          <div class="sk-feature">
+            <span class="sk sk-line" style="width:170px"></span>
+            <div class="sk-vs">
+              <div class="sk-team"><span class="sk sk-logo"></span><span class="sk sk-line"></span></div>
+              <span class="sk sk-line" style="width:28px"></span>
+              <div class="sk-team"><span class="sk sk-logo"></span><span class="sk sk-line"></span></div>
+            </div>
+            <span class="sk sk-line" style="width:64%"></span>
+          </div>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Match lists">
+          <button class="is-active" data-tab="upcoming" role="tab" aria-selected="true">Upcoming</button>
+          <button data-tab="results" role="tab" aria-selected="false">Results &amp; history</button>
+        </div>
+
+        <div data-tab-panel="upcoming">
+          <div class="match-list" id="upcomingList">
+            <div class="sk-match-row"><span class="sk" style="width:52px;height:34px;border-radius:8px"></span><span class="sk-grow"><span class="sk sk-line" style="width:58%"></span><span class="sk sk-line" style="width:38%;margin-top:8px"></span></span><span class="sk sk-line" style="width:74px"></span></div>
+            <div class="sk-match-row"><span class="sk" style="width:52px;height:34px;border-radius:8px"></span><span class="sk-grow"><span class="sk sk-line" style="width:66%"></span><span class="sk sk-line" style="width:42%;margin-top:8px"></span></span><span class="sk sk-line" style="width:74px"></span></div>
+            <div class="sk-match-row"><span class="sk" style="width:52px;height:34px;border-radius:8px"></span><span class="sk-grow"><span class="sk sk-line" style="width:52%"></span><span class="sk sk-line" style="width:34%;margin-top:8px"></span></span><span class="sk sk-line" style="width:74px"></span></div>
+          </div>
+        </div>
+
+        <div data-tab-panel="results" class="hide">
+          <div class="match-list" id="resultsList">
+            <div class="sk-match-row"><span class="sk" style="width:52px;height:34px;border-radius:8px"></span><span class="sk-grow"><span class="sk sk-line" style="width:62%"></span><span class="sk sk-line" style="width:40%;margin-top:8px"></span></span><span class="sk sk-line" style="width:74px"></span></div>
+            <div class="sk-match-row"><span class="sk" style="width:52px;height:34px;border-radius:8px"></span><span class="sk-grow"><span class="sk sk-line" style="width:56%"></span><span class="sk sk-line" style="width:36%;margin-top:8px"></span></span><span class="sk sk-line" style="width:74px"></span></div>
+            <div class="sk-match-row"><span class="sk" style="width:52px;height:34px;border-radius:8px"></span><span class="sk-grow"><span class="sk sk-line" style="width:68%"></span><span class="sk sk-line" style="width:44%;margin-top:8px"></span></span><span class="sk sk-line" style="width:74px"></span></div>
+          </div>
+        </div>
+
+        <div class="next-match" style="margin-top:32px">
+          <div class="next-match__stripe"></div>
+          <div class="next-match__inner">
+            <div>
+              <div class="next-match__eyebrow"><span class="live-dot"></span> Want to play next season?</div>
+              <h2 class="display" style="font-size:34px">Get your player code before selection day.</h2>
+              <p class="muted" style="margin:8px 0 0;font-size:13px">Create your player profile with a photo and playing role. The league admin uses your code to add you to a team.</p>
+            </div>
+            <div class="next-match__side">
+              <a class="btn btn--yellow" href="register.html">Register as a player →</a>
+              <div class="next-match__note">Registrations for PCL 2026 are open</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/app.js?v=7"></script>
+</body>
+</html>

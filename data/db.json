@@ -1,0 +1,677 @@
+{
+  "settings": {
+    "siteName": "Padi Cricket League",
+    "shortName": "PCL",
+    "tagline": "Where Padi plays cricket.",
+    "season": "PCL 2026",
+    "founder": "MANIKANDAN",
+    "founded": "2019",
+    "venue": "Padi Ground, Chennai",
+    "email": "hello@padicricketleague.com",
+    "phone": "+91 90000 00000",
+    "address": "Padi, Chennai, Tamil Nadu 600050",
+    "registrationOpen": true,
+    "social": {
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com",
+      "facebook": "https://facebook.com",
+      "whatsapp": "https://wa.me/919000000000"
+    },
+    "about": {
+      "heading": "Built in Padi. Played for pride.",
+      "body": "The Padi Cricket League started in 2019 with four teams, one ground and a simple idea — give the neighbourhood the kind of cricket it deserves.\n\nSeven seasons later, PCL is eight teams, 140+ registered players and a packed calendar of day-night matches at Padi Ground. Every Sunday the boundary ropes go up, the scoreboard goes live and the street turns up to watch.\n\nThe league is built by players, for players. Registrations are open to anyone from Padi and the surrounding neighbourhoods — create a player profile, get your player code and wait for the team selection day.",
+      "image": "",
+      "stats": [
+        {
+          "label": "Teams",
+          "value": "8"
+        },
+        {
+          "label": "Registered players",
+          "value": "140+"
+        },
+        {
+          "label": "Seasons",
+          "value": "7"
+        },
+        {
+          "label": "Matches played",
+          "value": "96"
+        }
+      ]
+    }
+  },
+  "banners": [
+    {
+      "id": "banner-1",
+      "text": "PCL 2026 player registrations are open — create your profile and get your player code.",
+      "highlight": "Register now",
+      "link": "register.html",
+      "image": "",
+      "active": true
+    },
+    {
+      "id": "banner-2",
+      "text": "Match 32 highlights: Padi Panthers defend 182 in a last-over final.",
+      "highlight": "Watch",
+      "link": "matches.html",
+      "image": "",
+      "active": true
+    }
+  ],
+  "heroSlides": [
+    {
+      "id": "hero-1",
+      "eyebrow": "Match 32 · Final · Padi Ground",
+      "title": "Panthers crowned PCL 2026 champions",
+      "subtitle": "A last-over thriller under the lights. Arun Kumar's 78 set it up, Vignesh R defended nine off the last over and Padi Panthers lifted the trophy.",
+      "meta": "Final · Padi Ground, Chennai",
+      "ctaText": "View match centre",
+      "ctaLink": "matches.html",
+      "image": "/assets/seed/hero-1.svg",
+      "active": true
+    },
+    {
+      "id": "hero-2",
+      "eyebrow": "Season 2026 · Registrations open",
+      "title": "Your street. Your team. Your league.",
+      "subtitle": "Create a player profile with your photo and playing role, get a unique player code, and let the league admin pick you on selection day.",
+      "meta": "Open to players from Padi and nearby areas",
+      "ctaText": "Register as a player",
+      "ctaLink": "register.html",
+      "image": "/assets/seed/hero-2.svg",
+      "active": true
+    },
+    {
+      "id": "hero-3",
+      "eyebrow": "Next up · Sunday, 4:00 PM",
+      "title": "Panthers vs Royals, under the lights",
+      "subtitle": "The league leaders meet the defending champions at Padi Ground. Gates open at 3:00 PM — entry is free for everyone.",
+      "meta": "Padi Ground · Free entry",
+      "ctaText": "Match preview",
+      "ctaLink": "matches.html",
+      "image": "/assets/seed/hero-3.svg",
+      "active": true
+    }
+  ],
+  "results": [
+    {
+      "id": "result-1",
+      "matchNo": "Match 32",
+      "stage": "Final",
+      "teamA": "Padi Panthers",
+      "logoA": "/assets/seed/panthers.svg",
+      "scoreA": "182/6",
+      "oversA": "20.0 overs",
+      "teamB": "Padi Royals",
+      "logoB": "/assets/seed/royals.svg",
+      "scoreB": "176/8",
+      "oversB": "20.0 overs",
+      "summary": "Padi Panthers won by 6 runs",
+      "venue": "Padi Ground, Chennai",
+      "date": "06 Dec 2026 · 4:00 PM",
+      "mom": "Arun Kumar",
+      "momStat": "Runs: 78 (46)",
+      "momPhoto": ""
+    },
+    {
+      "id": "result-2",
+      "matchNo": "Match 31",
+      "stage": "Qualifier 2",
+      "teamA": "Padi Royals",
+      "logoA": "/assets/seed/royals.svg",
+      "scoreA": "156/5",
+      "oversA": "19.2 overs",
+      "teamB": "Padi Strikers",
+      "logoB": "/assets/seed/strikers.svg",
+      "scoreB": "152/9",
+      "oversB": "20.0 overs",
+      "summary": "Padi Royals won by 5 wickets",
+      "venue": "Padi Ground, Chennai",
+      "date": "02 Dec 2026 · 4:00 PM",
+      "mom": "Karthik S",
+      "momStat": "Runs: 64* (41)",
+      "momPhoto": ""
+    },
+    {
+      "id": "result-3",
+      "matchNo": "Match 30",
+      "stage": "Qualifier 1",
+      "teamA": "Padi Panthers",
+      "logoA": "/assets/seed/panthers.svg",
+      "scoreA": "168/7",
+      "oversA": "20.0 overs",
+      "teamB": "Padi Titans",
+      "logoB": "/assets/seed/titans.svg",
+      "scoreB": "164/8",
+      "oversB": "20.0 overs",
+      "summary": "Padi Panthers won by 4 runs",
+      "venue": "Padi Ground, Chennai",
+      "date": "29 Nov 2026 · 4:00 PM",
+      "mom": "Vignesh R",
+      "momStat": "4/22 · 4 overs",
+      "momPhoto": ""
+    }
+  ],
+  "points": [
+    {
+      "id": "pt-1",
+      "team": "Padi Panthers",
+      "logo": "/assets/seed/panthers.svg",
+      "mat": 7,
+      "won": 5,
+      "lost": 2,
+      "nr": 0,
+      "nrr": 0.548,
+      "forScore": "1336/137.1",
+      "againstScore": "1247/135.4",
+      "pts": 10,
+      "form": "W,W,L,W,W"
+    },
+    {
+      "id": "pt-2",
+      "team": "Padi Royals",
+      "logo": "/assets/seed/royals.svg",
+      "mat": 7,
+      "won": 5,
+      "lost": 2,
+      "nr": 0,
+      "nrr": 0.095,
+      "forScore": "1180/136.0",
+      "againstScore": "1190/138.4",
+      "pts": 10,
+      "form": "W,W,W,L,W"
+    },
+    {
+      "id": "pt-3",
+      "team": "Padi Strikers",
+      "logo": "/assets/seed/strikers.svg",
+      "mat": 7,
+      "won": 4,
+      "lost": 3,
+      "nr": 0,
+      "nrr": 0.412,
+      "forScore": "1178/137.2",
+      "againstScore": "1132/140.0",
+      "pts": 8,
+      "form": "L,W,W,L,W"
+    },
+    {
+      "id": "pt-4",
+      "team": "Padi Titans",
+      "logo": "/assets/seed/titans.svg",
+      "mat": 7,
+      "won": 4,
+      "lost": 3,
+      "nr": 0,
+      "nrr": -0.013,
+      "forScore": "1150/131.5",
+      "againstScore": "1210/138.3",
+      "pts": 8,
+      "form": "W,W,L,W,L"
+    },
+    {
+      "id": "pt-5",
+      "team": "Padi Chargers",
+      "logo": "/assets/seed/chargers.svg",
+      "mat": 7,
+      "won": 4,
+      "lost": 3,
+      "nr": 0,
+      "nrr": -0.146,
+      "forScore": "1154/133.4",
+      "againstScore": "1213/137.6",
+      "pts": 8,
+      "form": "L,W,W,W,L"
+    },
+    {
+      "id": "pt-6",
+      "team": "Padi Warriors",
+      "logo": "/assets/seed/warriors.svg",
+      "mat": 7,
+      "won": 3,
+      "lost": 4,
+      "nr": 0,
+      "nrr": 0.134,
+      "forScore": "1260/133.0",
+      "againstScore": "1278/136.5",
+      "pts": 6,
+      "form": "W,L,W,L,W"
+    },
+    {
+      "id": "pt-7",
+      "team": "Padi Blasters",
+      "logo": "/assets/seed/blasters.svg",
+      "mat": 7,
+      "won": 2,
+      "lost": 5,
+      "nr": 0,
+      "nrr": -0.768,
+      "forScore": "1059/126.3",
+      "againstScore": "1115/122.0",
+      "pts": 4,
+      "form": "L,L,W,L,L"
+    },
+    {
+      "id": "pt-8",
+      "team": "Padi Kings",
+      "logo": "/assets/seed/kings.svg",
+      "mat": 7,
+      "won": 1,
+      "lost": 6,
+      "nr": 0,
+      "nrr": -1.629,
+      "forScore": "1120/135.0",
+      "againstScore": "1239/124.5",
+      "pts": 2,
+      "form": "L,L,L,W,L"
+    }
+  ],
+  "performers": [
+    {
+      "id": "perf-1",
+      "category": "Most Runs",
+      "player": "Arun Kumar",
+      "team": "Padi Panthers",
+      "value": "428",
+      "note": "9 innings · Strike rate 148.2",
+      "photo": "/uploads/img-1797054696643-d6217cbf.png"
+    },
+    {
+      "id": "perf-2",
+      "category": "Most Wickets",
+      "player": "Vignesh R",
+      "team": "Padi Panthers",
+      "value": "21",
+      "note": "9 matches · Best 4/22",
+      "photo": "/uploads/img-1797054762660-be2e3bf4.png"
+    },
+    {
+      "id": "perf-3",
+      "category": "Highest Score",
+      "player": "Karthik S",
+      "team": "Padi Royals",
+      "value": "118*",
+      "note": "vs Padi Kings · 54 balls",
+      "photo": "/uploads/img-1797054777125-d5ddb867.png"
+    },
+    {
+      "id": "perf-4",
+      "category": "Best Economy",
+      "player": "Manoj P",
+      "team": "Padi Titans",
+      "value": "5.42",
+      "note": "24 overs · 9 wickets",
+      "photo": "/uploads/img-1797054786954-53f7f5ee.png"
+    }
+  ],
+  "sponsors": [
+    {
+      "id": "sp-1",
+      "name": "Padi Motors",
+      "tier": "Title partner",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-2",
+      "name": "Sri Balaji Textiles",
+      "tier": "Powered by",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-3",
+      "name": "Kaveri Hospitals",
+      "tier": "Powered by",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-4",
+      "name": "Chennai Coffee Co.",
+      "tier": "Associate partner",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-5",
+      "name": "Metro Fitness",
+      "tier": "Associate partner",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-6",
+      "name": "Zyro Sports",
+      "tier": "Associate partner",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-7",
+      "name": "GreenLeaf Organics",
+      "tier": "Associate partner",
+      "image": "",
+      "link": "#"
+    },
+    {
+      "id": "sp-8",
+      "name": "Anna Nagar Opticals",
+      "tier": "Associate partner",
+      "image": "",
+      "link": "#"
+    }
+  ],
+  "matches": [
+    {
+      "id": "match-next",
+      "matchNo": "Match 33",
+      "teamA": "Padi Panthers",
+      "logoA": "/assets/seed/panthers.svg",
+      "teamB": "Padi Royals",
+      "logoB": "/assets/seed/royals.svg",
+      "date": "2026-12-20T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "upcoming",
+      "result": "",
+      "mom": "",
+      "momStat": "",
+      "note": "Gates open 3:00 PM · Free entry"
+    },
+    {
+      "id": "match-32",
+      "matchNo": "Match 32",
+      "teamA": "Padi Panthers",
+      "logoA": "/assets/seed/panthers.svg",
+      "teamB": "Padi Royals",
+      "logoB": "/assets/seed/royals.svg",
+      "date": "2026-12-06T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "completed",
+      "result": "Padi Panthers won by 6 runs",
+      "mom": "Arun Kumar",
+      "momStat": "78 (46)",
+      "note": "Final"
+    },
+    {
+      "id": "match-31",
+      "matchNo": "Match 31",
+      "teamA": "Padi Royals",
+      "logoA": "/assets/seed/royals.svg",
+      "teamB": "Padi Strikers",
+      "logoB": "/assets/seed/strikers.svg",
+      "date": "2026-12-02T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "completed",
+      "result": "Padi Royals won by 5 wickets",
+      "mom": "Karthik S",
+      "momStat": "64* (41)",
+      "note": "Qualifier 2"
+    },
+    {
+      "id": "match-30",
+      "matchNo": "Match 30",
+      "teamA": "Padi Panthers",
+      "logoA": "/assets/seed/panthers.svg",
+      "teamB": "Padi Titans",
+      "logoB": "/assets/seed/titans.svg",
+      "date": "2026-11-29T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "completed",
+      "result": "Padi Panthers won by 4 runs",
+      "mom": "Vignesh R",
+      "momStat": "4/22",
+      "note": "Qualifier 1"
+    },
+    {
+      "id": "match-29",
+      "teamA": "Padi Chargers",
+      "logoA": "/assets/seed/chargers.svg",
+      "teamB": "Padi Blasters",
+      "logoB": "/assets/seed/blasters.svg",
+      "matchNo": "Match 29",
+      "date": "2026-11-22T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "completed",
+      "result": "Padi Chargers won by 22 runs",
+      "mom": "Dinesh M",
+      "momStat": "52 (30) · 2/18",
+      "note": "League stage"
+    },
+    {
+      "id": "match-28",
+      "teamA": "Padi Warriors",
+      "logoA": "/assets/seed/warriors.svg",
+      "teamB": "Padi Kings",
+      "logoB": "/assets/seed/kings.svg",
+      "matchNo": "Match 28",
+      "date": "2026-11-15T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "completed",
+      "result": "Padi Warriors won by 7 wickets",
+      "mom": "Sathish V",
+      "momStat": "71 (48)",
+      "note": "League stage"
+    },
+    {
+      "id": "match-27",
+      "teamA": "Padi Strikers",
+      "logoA": "/assets/seed/strikers.svg",
+      "teamB": "Padi Titans",
+      "logoB": "/assets/seed/titans.svg",
+      "matchNo": "Match 27",
+      "date": "2026-11-08T16:00",
+      "time": "4:00 PM",
+      "venue": "Padi Ground, Chennai",
+      "status": "completed",
+      "result": "Padi Titans won by 3 wickets",
+      "mom": "Manoj P",
+      "momStat": "3/19 · 4 overs",
+      "note": "League stage"
+    }
+  ],
+  "teams": [
+    {
+      "id": "team-panthers",
+      "name": "Padi Panthers",
+      "shortName": "Panthers",
+      "city": "Padi",
+      "captain": "Arun Kumar",
+      "color": "#5b1fa6",
+      "logo": "/assets/seed/panthers.svg",
+      "description": "The most followed side in PCL — back-to-back finalists with the strongest top order in the league.",
+      "founded": "2019"
+    },
+    {
+      "id": "team-royals",
+      "name": "Padi Royals",
+      "shortName": "Royals",
+      "city": "Padi",
+      "captain": "Karthik S",
+      "color": "#0b3d91",
+      "logo": "/assets/seed/royals.svg",
+      "description": "Defending champions. Built around patient batting and a spin attack that strangles the middle overs.",
+      "founded": "2019"
+    },
+    {
+      "id": "team-strikers",
+      "name": "Padi Strikers",
+      "shortName": "Strikers",
+      "city": "Padi",
+      "captain": "Dinesh M",
+      "color": "#d81b60",
+      "logo": "/assets/seed/strikers.svg",
+      "description": "The big-hitting entertainers of PCL. No total is safe when the Strikers top order gets going.",
+      "founded": "2020"
+    },
+    {
+      "id": "team-titans",
+      "name": "Padi Titans",
+      "shortName": "Titans",
+      "city": "Padi",
+      "captain": "Manoj P",
+      "color": "#00796b",
+      "logo": "/assets/seed/titans.svg",
+      "description": "Disciplined, relentless and always in the playoffs. Titans win the moments that matter.",
+      "founded": "2020"
+    },
+    {
+      "id": "team-chargers",
+      "name": "Padi Chargers",
+      "shortName": "Chargers",
+      "city": "Padi",
+      "captain": "Sathish V",
+      "color": "#e65100",
+      "logo": "/assets/seed/chargers.svg",
+      "description": "A young side that runs hard between the wickets and never gives up a chase.",
+      "founded": "2021"
+    },
+    {
+      "id": "team-warriors",
+      "name": "Padi Warriors",
+      "shortName": "Warriors",
+      "city": "Padi",
+      "captain": "Balaji K",
+      "color": "#6d4c41",
+      "logo": "/assets/seed/warriors.svg",
+      "description": "The most experienced dressing room in the league, full of old-school Padi cricket.",
+      "founded": "2021"
+    },
+    {
+      "id": "team-blasters",
+      "name": "Padi Blasters",
+      "shortName": "Blasters",
+      "city": "Padi",
+      "captain": "Naveen T",
+      "color": "#c62828",
+      "logo": "/assets/seed/blasters.svg",
+      "description": "Explosive, unpredictable and never boring. The Blasters are everyone's second favourite team.",
+      "founded": "2022"
+    },
+    {
+      "id": "team-kings",
+      "name": "Padi Kings",
+      "shortName": "Kings",
+      "city": "Padi",
+      "captain": "Ramesh N",
+      "color": "#283593",
+      "logo": "/assets/seed/kings.svg",
+      "description": "A proud neighbourhood side rebuilding around a new generation of Padi cricketers.",
+      "founded": "2023"
+    }
+  ],
+  "players": [
+    {
+      "id": "player-demo-1",
+      "name": "Demo Player",
+      "email": "demo@gmail.com",
+      "phone": "+91 90000 11111",
+      "role": "All-Rounder",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm medium",
+      "photo": "",
+      "code": "PCL-DEMO-2026",
+      "status": "approved",
+      "teamId": "team-panthers",
+      "createdAt": "2026-11-01T10:00:00.000Z",
+      "passwordHash": "64a7a62821856b809089b5663fe670b7:63614fff55c0afd730fc4a5ff51a012cb2defb9a367c3a9e177949b09a5f58887a1b400cc130dbdb032f4f171c78fbb4cedd9697453a08b437832504957d64f1"
+    },
+    {
+      "id": "player-demo-2",
+      "name": "Sanjay R",
+      "email": "sanjay.demo@gmail.com",
+      "phone": "+91 90000 22222",
+      "role": "Batter",
+      "battingStyle": "Left-hand bat",
+      "bowlingStyle": "—",
+      "photo": "",
+      "code": "PCL-DEMO-2027",
+      "status": "approved",
+      "teamId": "team-panthers",
+      "createdAt": "2026-11-02T10:00:00.000Z",
+      "passwordHash": "c91b17f06191d041f69535e0cf67a7f6:f4a3f5d3ec7306eca632ff78009d4b0619361376d940e552c32eaf2c2d1c488529b426040a34ab5c62a87d0ed7f8397393599dc698220f2f02cb22eeb4aa6db2"
+    },
+    {
+      "id": "player-demo-3",
+      "name": "Praveen K",
+      "email": "praveen.demo@gmail.com",
+      "phone": "+91 90000 33333",
+      "role": "Bowler",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "photo": "",
+      "code": "PCL-DEMO-2028",
+      "status": "approved",
+      "teamId": "team-panthers",
+      "createdAt": "2026-11-03T10:00:00.000Z",
+      "passwordHash": "61fae78d18f5cfe1805fdc652843ef53:be674f6116dbb5604c035997eef7ce0ce791ec9c4dec86bcb71a1f5814e711010c9c120f3480935aba51994cd6990c2922ccb93c5be9cca1d0f56c4cf9c7194d"
+    },
+    {
+      "id": "player-efee6f9411",
+      "name": "GOKULAKRISHNAN",
+      "email": "luminocore001@gmail.com",
+      "phone": "9445376413",
+      "role": "Bowler",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "photo": "/uploads/img-1797053440550-7b9fc47b.jpg",
+      "code": "PCL-K5QT-AW49",
+      "status": "approved",
+      "teamId": "team-strikers",
+      "passwordHash": "5df0cdab1fdc565ccef622e874953840:2c90aa0feb7b64fbd3c319eabcbe587f465bd86394670b862541b9d0ec13b8cfcc15fbe36e3c5f1a2a02132979b067742cb52c1383d915fd94e7d6f02c54d5bd",
+      "createdAt": "2026-12-12T05:30:40.677Z"
+    },
+    {
+      "id": "player-e6ddc2b22e",
+      "name": "Jeevan",
+      "email": "jeevan@gmail.com",
+      "phone": "",
+      "role": "Batter",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "photo": "/uploads/img-1797054347529-6371b528.jpg",
+      "code": "PCL-4DYS-MZ3Z",
+      "status": "approved",
+      "teamId": "team-strikers",
+      "passwordHash": "e7eca64642367595f80c1aa3df4ee9e2:fdceee69bb387349f1db19da0906ab85b18291f4a866d0ca88ef1c69501ef55eac3c77b201119633a26979bca964a71df18a3403ba2426f1d6209632185eb2d5",
+      "createdAt": "2026-12-12T05:45:47.667Z"
+    },
+    {
+      "id": "player-34d3c0c847",
+      "name": "Tamil",
+      "email": "tamil@gmail.com",
+      "phone": "",
+      "role": "Wicket-Keeper",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "photo": "/uploads/img-1797054411972-cf703ebb.jpg",
+      "code": "PCL-QTES-NFUM",
+      "status": "approved",
+      "teamId": "team-strikers",
+      "passwordHash": "1c006eaa129f55ea1ba82dd1257a9489:d316be0543cd8dd3307ccd0bf0af1d25be500a9ae4d04204f22dfcf34be8ab3973d7df9e51327ffe8994366c76adc79265a14c514a6d368d8ce0e476e67ec077",
+      "createdAt": "2026-12-12T05:46:52.066Z"
+    },
+    {
+      "id": "player-37f90f7fe9",
+      "name": "Priyan",
+      "email": "priyan@gmail.com",
+      "phone": "",
+      "role": "All-Rounder",
+      "battingStyle": "Right-hand bat",
+      "bowlingStyle": "Right-arm fast",
+      "photo": "/uploads/img-1797054509564-16253081.jpg",
+      "code": "PCL-8GX9-R5H4",
+      "status": "approved",
+      "teamId": "team-strikers",
+      "passwordHash": "f2cab496a8ecfad8d7e967b4d2a39e95:94d0d5f68550f53fc49ac110c4b08adb14f14d9dcd8cafd94181a5110fb807ee8f0dded953491c1453d7504d67a8db7c526e9613cc85b8b4cd3de51426600d1e",
+      "createdAt": "2026-12-12T05:48:29.659Z"
+    }
+  ]
+}

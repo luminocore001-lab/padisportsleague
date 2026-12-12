@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b0733"/>
+      <stop offset="0.45" stop-color="#33105f"/>
+      <stop offset="1" stop-color="#2a0b52"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3ce0c4" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3ce0c4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="72%" cy="42%" r="45%">
+      <stop offset="0" stop-color="#3ce0c4" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#3ce0c4" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#3ce0c4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#halo)"/>
+
+  <g opacity="0.5">
+    <polygon points="1030,0 1250,0 900,900 690,900" fill="url(#beam)"/>
+    <polygon points="1390,0 1480,0 1210,900 1080,900" fill="url(#beam)" opacity="0.7"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" opacity="0.12">
+    <circle cx="1230" cy="470" r="290" stroke-width="2"/>
+    <circle cx="1230" cy="470" r="360" stroke-width="1.5"/>
+    <circle cx="1230" cy="470" r="430" stroke-width="1"/>
+    <path d="M700 900 C 900 620 1180 560 1600 610" stroke-width="2"/>
+  </g>
+
+  <g opacity="0.8">
+    <circle cx="1230" cy="455" r="120" fill="#8f1d2c"/>
+    <circle cx="1230" cy="455" r="120" fill="none" stroke="#ffd8c9" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M1160 365 C 1215 430 1245 480 1300 545" fill="none" stroke="#ffe6d8" stroke-opacity="0.65" stroke-width="4"/>
+    <path d="M1300 365 C 1245 430 1215 480 1160 545" fill="none" stroke="#ffe6d8" stroke-opacity="0.35" stroke-width="3"/>
+  </g>
+
+  <g font-family="Arial Black, Arial, sans-serif" fill="#3ce0c4" opacity="0.10">
+    <text x="1010" y="795" font-size="420" letter-spacing="-18">PCL</text>
+  </g>
+
+  <g opacity="0.16" fill="none" stroke="#3ce0c4" stroke-width="3">
+    <path d="M60 760 h240"/>
+    <path d="M1260 190 l40 -40 M1310 240 l40 -40 M1260 240 l40 40 M1310 190 l40 40"/>
+  </g>
+  <rect x="0" y="0" width="1600" height="900" fill="none"/>
+</svg>
